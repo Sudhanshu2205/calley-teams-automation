@@ -1,0 +1,19 @@
+# Maven target output
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Test output and reports
+test-output/
+test-output/reports/
+test-output/screenshots/
+temp-testng-customsuite.xml
+
+# Local driver binaries
+*.exe
+*.log
